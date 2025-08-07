@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Auto Services | Tires & Automotive Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0a193d49-d725-4911-9aea-4a01765e4ed5.png') no-repeat center center;
+            background-size: cover;
+        }
+        
+        .tire-animation {
+            animation: spin 15s linear infinite;
+        }
+        
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-gray-900 text-white shadow-lg">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e424832e-baed-4458-a303-fa5438270e00.png" alt="AutoPro Tire logo - a stylized tire with wings" class="h-12 w-12">
+                    <span class="font-bold text-xl">AutoPro Tire</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="#services" class="hover:text-yellow-400">Services</a>
+                    <a href="#tires" class="hover:text-yellow-400">Tires</a>
+                    <a href="#about" class="hover:text-yellow-400">About Us</a>
+                    <a href="#contact" class="hover:text-yellow-400">Contact</a>
+                </div>
+                <button class="md:hidden text-white focus:outline-none">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero text-white py-32">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Premium Auto Care Services</h1>
+            <p class="text-xl md:text-2xl mb-8">Expert tire services and complete automotive care for your vehicle</p>
+            <button class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-6 rounded-full text-lg transition duration-300">
+                Book an Appointment
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Our Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="flex justify-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5e17b0ee-1e72-4369-8808-1301546af7d7.png" alt="Tire rotation service icon showing circular motion arrows around a tire" class="h-20 w-20 tire-animation">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Tire Rotation</h3>
+                    <p class="text-gray-600 mb-4">Extend tire life with our precise rotation service that ensures even wear for all your tires.</p>
+                    <a href="#" class="text-yellow-500 font-medium hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="flex justify-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/333630e6-e408-4534-aef8-83cd23272477.png" alt="Wheel alignment illustration showing proper vehicle wheel angles" class="h-20 w-20">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Wheel Alignment</h3>
+                    <p class="text-gray-600 mb-4">Precision alignment to keep your vehicle driving straight and prevent uneven tire wear.</p>
+                    <a href="#" class="text-yellow-500 font-medium hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="flex justify-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f475d004-d67a-4543-96a9-9ed74ae1fcaa.png" alt="Tire pressure check and inflation service icon" class="h-20 w-20">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Tire Pressure Check</h3>
+                    <p class="text-gray-600 mb-4">Proper inflation improves fuel efficiency, handling, and extends tire lifespan.</p>
+                    <a href="#" class="text-yellow-500 font-medium hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="flex justify-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/206b5fdf-b244-49e0-8bec-217116b52566.png" alt="Car oil change service with a wrench and oil can icon" class="h-20 w-20">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Oil Change</h3>
+                    <p class="text-gray-600 mb-4">Premium oil change services to keep your engine running smoothly and efficiently.</p>
+                    <a href="#" class="text-yellow-500 font-medium hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="flex justify-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6836075f-5ee3-436e-997e-68667ab4307d.png" alt="Battery check and replacement service icon" class="h-20 w-20">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Battery Services</h3>
+                    <p class="text-gray-600 mb-4">Testing, charging, and replacement to ensure your vehicle starts reliably.</p>
+                    <a href="#" class="text-yellow-500 font-medium hover:text-yellow-600">Learn more →</a>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6">
+                    <div class="flex justify-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ab97092e-f4b0-4134-bdb7-da424093cbab.png" alt="Brake service icon showing a brake disc and caliper" class="h-20 w-20">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Brake Services</h3>
+                    <p class="text-gray-600 mb-4">Complete brake inspection and repair to keep you safe on the road.</p>
+                    <a href="#" class="text-yellow-500 font-medium hover:text-yellow-600">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tire Showcase Section -->
+    <section id="tires" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Premium Tire Selection</h2>
+            
+            <div class="mb-12">
+                <div class="bg-yellow-500 text-black p-4 rounded-lg shadow-md">
+                    <div class="flex items-center space-x-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1e715bd9-7463-4d93-930e-fc6bce381847.png" alt="Tire finder tool icon with magnifying glass and tire" class="h-12 w-12">
+                        <div class="flex-1">
+                            <h3 class="font-bold text-lg">Find the Perfect Tires for Your Vehicle</h3>
+                            <p>Use our tire matching tool to find the best options for your driving needs.</p>
+                        </div>
+                        <button class="bg-black text-white px-4 py-2 rounded hover:bg-gray-800 transition">Tire Finder</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Tire 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cee4dd3a-b754-4e19-8d08-0073e8345fa6.png" alt="All-season tire with deep tread pattern for year-round performance" class="w-full h-48 object-cover">
+                        <div class="absolute top-2 right-2 bg-yellow-500 text-black px-2 py-1 rounded-full text-xs font-bold">Best Seller</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">All-Season Pro</h3>
+                        <p class="text-gray-600 text-sm mb-2">Perfect for year-round performance in various weather conditions</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-gray-800">$159.99</span>
+                            <button class="bg-yellow-500 hover:bg-yellow-600 text-black px-3 py-1 rounded text-sm font-medium">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tire 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/891f13ad-143c-47a0-9cd0-8e631254f304.png" alt="High-performance summer tire with aggressive tread design" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Performance Ultra</h3>
+                        <p class="text-gray-600 text-sm mb-2">Ultra-high performance for sports cars and enthusiasts</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-gray-800">$199.99</span>
+                            <button class="bg-yellow-500 hover:bg-yellow-600 text-black px-3 py-1 rounded text-sm font-medium">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tire 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6888b981-87c4-402e-bb01-4cdf48165c70.png" alt="Rugged all-terrain tire for trucks and SUVs with deep lugs" class="w-full h-48 object-cover">
+                        <div class="absolute top-2 right-2 bg-green-500 text-white px-2 py-1 rounded-full text-xs font-bold">Eco+</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">All-Terrain XT</h3>
+                        <p class="text-gray-600 text-sm mb-2">Conquer any terrain while maintaining on-road comfort</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-gray-800">$179.99</span>
+                            <button class="bg-yellow-500 hover:bg-yellow-600 text-black px-3 py-1 rounded text-sm font-medium">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tire 4 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/634b3df2-f420-454e-a34f-4d13947407b4.png" alt="Winter tire with specialized tread pattern for snow and ice" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Winter Master</h3>
+                        <p class="text-gray-600 text-sm mb-2">Exceptional traction in snow and ice conditions</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-gray-800">$169.99</span>
+                            <button class="bg-yellow-500 hover:bg-yellow-600 text-black px-3 py-1 rounded text-sm font-medium">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <button class="border-2 border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-white font-bold py-2 px-6 rounded-full transition duration-300">
+                    View All Tire Options
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">About AutoPro Tire</h2>
+                    <p class="text-gray-600 mb-4">With over 25 years of experience in the automotive service industry, AutoPro Tire has built a reputation for excellence in tire services and complete vehicle care.</p>
+                    <p class="text-gray-600 mb-6">Our ASE-certified technicians are committed to providing honest, reliable service using only premium products and state-of-the-art equipment.</p>
+                    <div class="flex space-x-4">
+                        <div class="bg-yellow-100 p-4 rounded-lg text-center w-1/3">
+                            <div class="text-yellow-600 text-3xl font-bold mb-1">25+</div>
+                            <div class="text-gray-700 text-sm">Years Experience</div>
+                        </div>
+                        <div class="bg-yellow-100 p-4 rounded-lg text-center w-1/3">
+                            <div class="text-yellow-600 text-3xl font-bold mb-1">10K+</div>
+                            <div class="text-gray-700 text-sm">Satisfied Customers</div>
+                        </div>
+                        <div class="bg-yellow-100 p-4 rounded-lg text-center w-1/3">
+                            <div class="text-yellow-600 text-3xl font-bold mb-1">100%</div>
+                            <div class="text-gray-700 text-sm">Quality Guarantee</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4636aed2-e5e7-453d-9d78-22b821568884.png" alt="Modern auto service center with multiple car lifts and well-organized tools" class="rounded-lg shadow-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">What Our Customers Say</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/09c3e01b-5fa8-444d-b063-0b4c694ec323.png" alt="Sarah Johnson, satisfied customer portrait" class="h-12 w-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Sarah Johnson</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"The team at AutoPro Tire saved me when I had a flat tire on a road trip. They had me back on the road in no time with excellent service and fair pricing. Highly recommend!"</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4ae6572f-087d-496a-81d6-67457b2c76bf.png" alt="Mike Rodriguez, local business owner portrait" class="h-12 w-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Mike Rodriguez</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"As a business owner with multiple fleet vehicles, I trust AutoPro for all our tire needs. Their commercial services are reliable and keep our business moving."</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/10ff8235-2a39-4839-996d-6ee7173f5d31.png" alt="Lisa Chen, long-time customer portrait" class="h-12 w-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Lisa Chen</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"I've been coming to AutoPro Tire for years. They never try to upsell unnecessary services and always explain things clearly. Their winter tire packages are the best in town."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-yellow-500">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6 text-black">Ready for Exceptional Service?</h2>
+            <p class="text-xl mb-8 text-black">Schedule your appointment online or visit us today</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <button class="bg-black text-white font-bold py-3 px-8 rounded-full hover:bg-gray-800 transition duration-300">
+                    Book Now
+                </button>
+                <button class="bg-white text-black font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300">
+                    Call Us: (555) 555-5555
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">Contact Us</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="text-yellow-500 text-xl mr-4 mt-1">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Location</h4>
+                                <p class="text-gray-600">123 Auto Care Blvd, Suite 100<br>Your City, ST 12345</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-yellow-500 text-xl mr-4 mt-1">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Phone</h4>
+                                <p class="text-gray-600">(555) 555-5555</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-yellow-500 text-xl mr-4 mt-1">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Email</h4>
+                                <p class="text-gray-600">info@autoprotire.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-yellow-500 text-xl mr-4 mt-1">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Hours</h4>
+                                <p class="text-gray-600">Monday - Friday: 8:00 AM - 6:00 PM<br>
+                                Saturday: 9:00 AM - 4:00 PM<br>
+                                Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800">Send Us a Message</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-gray-700 mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="phone" class="block text-gray-700 mb-2">Phone</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="block text-gray-700 mb-2">Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-yellow-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-4 rounded transition duration-300">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="h-96 w-full">
+        <div class="w-full h-full flex items-center justify-center bg-gray-200">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/104687e8-d353-43b7-b230-066be86be8c8.png" alt="Map location of AutoPro Tire service center with marker" class="w-full h-full object-cover">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">AutoPro Tire</h4>
+                    <p class="text-gray-400">Your trusted partner for premium automotive services and tire solutions at competitive prices.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-yellow-400">Services</a></li>
+                        <li><a href="#tires" class="text-gray-400 hover:text-yellow-400">Tires</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-yellow-400">About Us</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-yellow-400">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400">Tire Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400">Wheel Alignment</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400">Brake Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400">Oil Changes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Stay Connected</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="text-gray-400 hover:text-yellow-400">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-400">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-400">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-yellow-400">
+                            <i class="fab fa-yelp"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400">Subscribe to our newsletter for special offers and maintenance tips.</p>
+                    <div class="mt-2 flex">
+                        <input type="email" placeholder="Your email" class="px-3 py-2 bg-gray-700 text-white rounded-l focus:outline-none w-full">
+                        <button class="bg-yellow-500 hover:bg-yellow-600 text-black px-4 py-2 rounded-r">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-gray-700 my-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2023 AutoPro Tire. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-yellow-400 text-sm">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-400 text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script for smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
